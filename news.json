@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-18",
+  "asof": "2026-11-30",
   "items": [
     {
       "date": "2026-10-10",
@@ -162,6 +162,17 @@
       "headline": "Third child due in May",
       "detail": "Drew Lock and his wife Natalie announced on Wednesday, Nov. 11 that they're expecting their third child, due in May 2027. They have a son, Layton, and a daughter, Landry. Lock has been starting in place of the injured Sam Darnold.",
       "source": "https://www.essentiallysports.com/nfl-active-news-seahawks-messages-pour-in-from-sam-darnolds-wife-katie-others-as-seahawks-backup-qb-announces-personal-news/"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "tribute",
+      "players": [
+        "00-0041562"
+      ],
+      "team": "LV",
+      "headline": "Gave $500K for MS research in his mom's honor",
+      "detail": "Fernando Mendoza donated another $500,000 to the University of Miami's Multiple Sclerosis Center of Excellence, bringing his total to $1 million. His mother, Elsa, has MS and played tennis at Miami. He got emotional during his speech about the gift.",
+      "source": "https://yardbarker.com/nfl/articles/fernando_mendozas_500000_donation_to_honour_his_mother_leaves_raiders_qb_in_tears/s1_17664_44632761"
     }
   ]
 }

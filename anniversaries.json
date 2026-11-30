@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-18",
+ "asof": "2026-11-30",
  "researched": [
   "00-0023459",
   "00-0026498",
@@ -179,7 +179,10 @@
   "00-0036973",
   "00-0041029",
   "00-0039398",
-  "00-0040170"
+  "00-0040170",
+  "00-0036252",
+  "00-0036894",
+  "00-0039738"
  ],
  "items": [
   {
@@ -926,19 +929,6 @@
   {
    "kind": "wedding",
    "players": [
-    "00-0033280"
-   ],
-   "team": "SF",
-   "relation": "wife",
-   "name": "Olivia Culpo",
-   "date": "2024-06-29",
-   "precision": "day",
-   "detail": "Christian McCaffrey married Olivia Culpo on June 29, 2024, at Watch Hill Chapel in Watch Hill, Rhode Island.",
-   "source": "https://www.theknot.com/content/olivia-culpo-relationship"
-  },
-  {
-   "kind": "wedding",
-   "players": [
     "00-0033288"
    ],
    "team": "SF",
@@ -948,32 +938,6 @@
    "precision": "month",
    "detail": "George Kittle married Claire Till in March 2020; their wedding registry listed March 27, 2020.",
    "source": "https://insideweddings.com/news/celebrity-style/george-kittle-from-the-san-francisco-49ers-got-married/42764/"
-  },
-  {
-   "kind": "wedding",
-   "players": [
-    "00-0037834"
-   ],
-   "team": "SF",
-   "relation": "wife",
-   "name": "Jenna Brandt",
-   "date": "2024-03-09",
-   "precision": "day",
-   "detail": "Brock Purdy married his college sweetheart Jenna Brandt on Saturday, March 9, 2024, in Des Moines, Iowa.",
-   "source": "https://www.si.com/nfl/2024/03/10/brock-purdy-49ers-quarterback-marries-college-sweetheart"
-  },
-  {
-   "kind": "wedding",
-   "players": [
-    "00-0039923"
-   ],
-   "team": "NYG",
-   "relation": "wife",
-   "name": "Katya Kuropas",
-   "date": "2026-04-11",
-   "precision": "day",
-   "detail": "J.J. McCarthy married his high school sweetheart Katya Kuropas on April 11, 2026, at the Zadun Ritz-Carlton in Los Cabos, Mexico.",
-   "source": "https://clutchpoints.com/celebrity/jj-mccarthy-marries-longtime-partner-katya-kuropas"
   },
   {
    "kind": "wedding",
@@ -1013,6 +977,19 @@
    "precision": "day",
    "detail": "Deion Burks' mother, Dionne Bolden, died of asthma complications on May 13, 2016, days after Mother's Day, at 42. He was 13 and was raised by his father, Daniel.",
    "source": "https://www.essentiallysports.com/ncaa-college-football-news-how-did-deion-burks-mother-die-when-did-the-tragedy-take-place"
+  },
+  {
+   "kind": "wedding",
+   "players": [
+    "00-0036252"
+   ],
+   "team": "PIT",
+   "relation": "wife",
+   "name": "Kianna Pittman",
+   "date": "2020-08-01",
+   "precision": "month",
+   "detail": "Michael Pittman Jr. married his high school sweetheart, Kianna, in August 2020.",
+   "source": "https://collegefootballnetwork.com/nfl/who-is-michael-pittman-jrs-wife/"
   }
  ]
 }
