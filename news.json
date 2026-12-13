@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-30",
+  "asof": "2026-12-13",
   "items": [
     {
       "date": "2026-10-10",
@@ -13,28 +13,26 @@
       "source": "https://tmz.com/2026/10/10/olivia-culpo-gives-birth-to-second-baby-with-christian-mccaffrey/"
     },
     {
-      "date": "2026-10-18",
-      "type": "expecting",
+      "date": "2026-12-08",
+      "type": "birth",
       "players": [
         "00-0036971"
       ],
       "team": "JAX",
-      "headline": "Baby boy on the way",
-      "detail": "Trevor Lawrence and his wife Marissa are expecting a son, announced in June. Marissa held a baby shower around the London game vs. Houston, and no birth had been announced as of Oct. 18.",
-      "source": "https://sports.yahoo.com/articles/celebrating-baby-boy-trevor-lawrence-184015191.html",
-      "until": "2026-12-31"
+      "headline": "Son Teddy born Dec. 8",
+      "detail": "Trevor and Marissa Lawrence's son, Theodore Austin \"Teddy\" Lawrence, was born Dec. 8 (8 lb, 11 oz), they announced on Instagram on Friday, Dec. 11. He joins daughter Shae, who turns 2 in January.",
+      "source": "https://www.yahoo.com/entertainment/celebrity/articles/nfl-quarterback-trevor-lawrence-wife-021624050.html"
     },
     {
-      "date": "2026-07-30",
-      "type": "expecting",
+      "date": "2026-12-04",
+      "type": "birth",
       "players": [
         "00-0037834"
       ],
       "team": "SF",
-      "headline": "Expecting baby No. 2",
-      "detail": "Brock Purdy and his wife Jenna announced in late July that their second child is coming, about a year after daughter Millie was born. No birth announcement found yet.",
-      "source": "https://www.si.com/onsi/athlete-lifestyle/brock-purdy-and-wife-jenna-announce-baby-no-2-just-weeks-before-nfl-season",
-      "until": "2027-01-31"
+      "headline": "Daughter Ruth Ann born",
+      "detail": "Jenna Purdy gave birth to the couple's second daughter on Friday night, Dec. 4. Brock Purdy played against the Giants that weekend, and they announced her name, Ruth Ann, on Monday, Dec. 7.",
+      "source": "https://sports.yahoo.com/nfl/articles/brock-purdy-wife-jenna-finally-013615941.html"
     },
     {
       "date": "2026-10-18",
@@ -72,16 +70,15 @@
       "source": "https://www.si.com/onsi/athlete-lifestyle/falcons-qb-michael-penix-jr-wife-olivia-make-major-personal-announcement"
     },
     {
-      "date": "2026-06-14",
-      "type": "expecting",
+      "date": "2026-12-10",
+      "type": "birth",
       "players": [
         "00-0039065"
       ],
       "team": "DET",
-      "until": "2026-12-31",
-      "headline": "First baby on the way",
-      "detail": "Sam LaPorta and his wife Callahan announced on their first wedding anniversary (June 14) that they're expecting their first child. No birth has been announced yet.",
-      "source": "https://heavy.com/sports/nfl/detroit-lions/life-changing-announcement-lions-sam-laporta/"
+      "headline": "First child born",
+      "detail": "Sam LaPorta and his wife, Callahan, announced on Instagram on Dec. 10 that they've welcomed their first child.",
+      "source": "https://www.yahoo.com/entertainment/celebrity/articles/congratulations-pour-jared-goffs-wife-194028104.html"
     },
     {
       "date": "2026-10-23",
