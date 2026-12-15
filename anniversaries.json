@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-13",
+ "asof": "2026-12-15",
  "researched": [
   "00-0023459",
   "00-0026498",
@@ -186,7 +186,8 @@
   "00-0033885",
   "00-0027973",
   "00-0039164",
-  "00-0040668"
+  "00-0040668",
+  "00-0041052"
  ],
  "items": [
   {
@@ -994,6 +995,19 @@
    "precision": "month",
    "detail": "Michael Pittman Jr. married his high school sweetheart, Kianna, in August 2020.",
    "source": "https://collegefootballnetwork.com/nfl/who-is-michael-pittman-jrs-wife/"
+  },
+  {
+   "kind": "wedding",
+   "players": [
+    "00-0041052"
+   ],
+   "team": "SF",
+   "relation": "wife",
+   "name": "Jada",
+   "date": "2026-07-23",
+   "precision": "day",
+   "detail": "Rookie Kaelon Black married his wife, Jada, at a courthouse on July 23, 2026, three months after the draft. Their son, Kaedyn, was born Oct. 17, Black's own birthday.",
+   "source": "https://sports.yahoo.com/nfl/articles/husband-dad-star-kaelon-black-063106665.html"
   }
  ]
 }
