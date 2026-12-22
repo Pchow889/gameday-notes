@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-15",
+ "asof": "2026-12-22",
  "researched": [
   "00-0023459",
   "00-0026498",
@@ -187,7 +187,11 @@
   "00-0027973",
   "00-0039164",
   "00-0040668",
-  "00-0041052"
+  "00-0041052",
+  "00-0033858",
+  "00-0037816",
+  "00-0036244",
+  "00-0033555"
  ],
  "items": [
   {
@@ -1008,6 +1012,19 @@
    "precision": "day",
    "detail": "Rookie Kaelon Black married his wife, Jada, at a courthouse on July 23, 2026, three months after the draft. Their son, Kaedyn, was born Oct. 17, Black's own birthday.",
    "source": "https://sports.yahoo.com/nfl/articles/husband-dad-star-kaelon-black-063106665.html"
+  },
+  {
+   "kind": "loss",
+   "players": [
+    "00-0033858"
+   ],
+   "team": "GB",
+   "relation": "father",
+   "name": "Wayne Smith",
+   "date": null,
+   "precision": "none",
+   "detail": "Jonnu Smith's father, Wayne, was killed in a tow-truck accident at 40 when Jonnu was 4. His mother, Karen, raised him and his five siblings.",
+   "source": "https://sportskeeda.com/nfl/jonnu-smith-parents"
   }
  ]
 }
