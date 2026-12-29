@@ -389,8 +389,8 @@ function notesFor(p, game, s){
   }
   const live = inCurWeek(s); // stat notes only for this refresh week
   if (live) {
-    for (const b of p.bonuses||[]) if (b.status==="soon") out.push({k:"bonus soon", pri:8, text:`${num(b.need)} ${bunit(b.stat,b.need)} from a ${b.amount} bonus (within ~3 games)`, bonus:b});
-    for (const b of p.bonuses||[]) if (b.status==="next") out.push({k:"bonus", pri:2, text:`${num(b.need)} ${bunit(b.stat,b.need)} from a ${b.amount} bonus (${num(b.cur)}/${num(b.threshold)})`, bonus:b});
+    for (const b of p.bonuses||[]) if (b.status==="soon") out.push({k:"bonus soon", pri:8, text:`${num(b.need)} ${bunit(b.stat,b.need)} from ${/^up to /.test(b.amount||"") ? b.amount+" in bonuses" : "a "+b.amount+" bonus"} (within ~3 games)`, bonus:b});
+    for (const b of p.bonuses||[]) if (b.status==="next") out.push({k:"bonus", pri:2, text:`${num(b.need)} ${bunit(b.stat,b.need)} from ${/^up to /.test(b.amount||"") ? b.amount+" in bonuses" : "a "+b.amount+" bonus"} (${num(b.cur)}/${num(b.threshold)})`, bonus:b});
     for (const r of pfrL.get(p.id)||[]) out.push({k:"lead", pri:2, text:`Needs ${num(r.need)} to reach ${r.place} all-time in ${noun(r.stat)}`});
     const pm = pfrM.get(p.id)||[];
     for (const r of pm) out.push({k:"mile", pri:2, text:`${num(r.need)} away from ${r.target} career ${noun(r.stat)}`});

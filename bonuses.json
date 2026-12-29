@@ -1,5 +1,5 @@
 {
-  "asof": "2026-11-22",
+  "asof": "2026-12-29",
   "items": [
     {
       "player": "00-0033375",
@@ -6182,6 +6182,72 @@
       "detail": "900 receiving yards or 80 catches in 2026 adds $250K to his 2028 salary",
       "notes": "Paid as future base-salary escalators, not 2026 cash; either one qualifies.",
       "source": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/inside-the-kyle-pitts-deal"
+    },
+    {
+      "player": "00-0033553",
+      "name": "James Conner",
+      "team": "ARI",
+      "stat": "rushing_yards",
+      "threshold": 500,
+      "amount": "$1M",
+      "detail": "$1M at 500 rushing yards (or 5 rushing TDs)",
+      "notes": "Rushing Production; either one qualifies",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
+    },
+    {
+      "player": "00-0033553",
+      "name": "James Conner",
+      "team": "ARI",
+      "stat": "rushing_tds",
+      "threshold": 5,
+      "amount": "$1M",
+      "detail": "$1M at 5 rushing TDs (or 500 rushing yards)",
+      "notes": "Rushing Production; either one qualifies",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
+    },
+    {
+      "player": "00-0038611",
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "stat": "rushing_tds",
+      "threshold": 8,
+      "amount": "up to $250K",
+      "detail": "up to $250K at 8 rushing TDs",
+      "notes": "Rushing TD Escalator; Paid as a future-salary escalator; either the 8- or 10-TD tier ($125K more each with a playoff berth)",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
+    },
+    {
+      "player": "00-0038611",
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "stat": "rushing_tds",
+      "threshold": 10,
+      "amount": "up to $250K",
+      "detail": "up to $250K at 10 rushing TDs",
+      "notes": "Rushing TD Escalator; Paid as a future-salary escalator; either the 8- or 10-TD tier",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
+    },
+    {
+      "player": "00-0038611",
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "stat": "rushing_yards",
+      "threshold": 800,
+      "amount": "up to $250K",
+      "detail": "up to $250K at 800 rushing yards",
+      "notes": "Rushing Yards Escalator; Paid as a future-salary escalator; either the 800- or 1,000-yard tier ($125K more each with a playoff berth)",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
+    },
+    {
+      "player": "00-0038611",
+      "name": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "stat": "rushing_yards",
+      "threshold": 1000,
+      "amount": "up to $250K",
+      "detail": "up to $250K at 1,000 rushing yards",
+      "notes": "Rushing Yards Escalator; Paid as a future-salary escalator; either the 800- or 1,000-yard tier",
+      "source": "https://www.spotrac.com/nfl/contracts/incentives/_/year/2026"
     }
   ],
   "coverage": {

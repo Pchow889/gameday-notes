@@ -44,7 +44,14 @@ dc = dc[(dc.dt == dc_time) & (dc.pos_abb.isin(["QB", "RB", "WR", "TE"]))]
 dc = dc[dc.pos_grp.str.contains("WR")]  # offensive base formation group
 WANT = {"QB": 2, "RB": 3, "WR": 5, "TE": 3}
 dc = dc.sort_values(["team", "pos_abb", "pos_rank"])
-dc = dc[dc.pos_rank <= dc.pos_abb.map(WANT)]
+# Also keep anyone further down the depth chart who has a tracked contract incentive,
+# so their bonus progress (and revenge games) still show.
+try:
+    _bonus_ids = {b["player"] for b in json.load(open("bonuses.json")).get("items", []) if b.get("player")}
+except FileNotFoundError:
+    _bonus_ids = set()
+dc = dc[(dc.pos_rank <= dc.pos_abb.map(WANT)) | dc.gsis_id.isin(_bonus_ids)]
+dc = dc.drop_duplicates("gsis_id")
 
 # ---- career + season stats ----
 regs = []
